@@ -19,7 +19,7 @@ on:
 jobs:
   test:
     name: Test IDC Portal (${{ matrix.environment }})
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-26.04
     timeout-minutes: 45
     permissions:
       contents: read
@@ -50,7 +50,7 @@ jobs:
         if: ${{ fromJSON(matrix.run_condition) }}
         uses: actions/setup-node@v7
         with:
-          node-version: '20'
+          node-version: '24'
           cache: 'npm'
 
       - name: Install dependencies

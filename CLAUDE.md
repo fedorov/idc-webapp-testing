@@ -8,7 +8,7 @@ npx playwright install --with-deps chromium firefox
 npm test  # first run creates baseline/reference-results.json
 ```
 
-Node.js 18+ required. No other system dependencies.
+Node.js 20+ required. No other system dependencies.
 
 ## Running tests
 
